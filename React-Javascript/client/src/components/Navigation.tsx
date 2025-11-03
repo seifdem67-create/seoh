@@ -8,6 +8,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import logo from "@assets/logo.png";
 
 export default function Navigation() {
   const { t, i18n } = useTranslation();
@@ -80,9 +81,11 @@ export default function Navigation() {
             className="flex items-center gap-2 group"
             data-testid="button-logo"
           >
-            <div className="w-10 h-10 bg-gradient-to-br from-primary to-accent rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
-              <span className="text-white font-bold text-xl">EA</span>
-            </div>
+            <img 
+              src={logo} 
+              alt="Emotional AI Band Logo" 
+              className="w-10 h-10 object-contain group-hover:scale-110 transition-transform"
+            />
             <span className="font-serif font-bold text-xl text-foreground hidden sm:block">
               Emotional AI Band
             </span>

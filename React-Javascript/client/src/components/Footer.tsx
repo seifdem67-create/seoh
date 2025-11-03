@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import { Heart } from "lucide-react";
-import { SiX, SiLinkedin, SiGithub } from "react-icons/si";
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -27,11 +26,6 @@ export default function Footer() {
     ],
   };
 
-  const socialLinks = [
-    { icon: SiX, href: "#", label: "X" },
-    { icon: SiLinkedin, href: "#", label: "LinkedIn" },
-    { icon: SiGithub, href: "#", label: "GitHub" },
-  ];
 
   return (
     <footer className="bg-[#121212] text-white pt-16 pb-8">
@@ -49,19 +43,6 @@ export default function Footer() {
             <p className="text-gray-400 leading-relaxed mb-6 max-w-sm">
               {t('footer.description')}
             </p>
-            <div className="flex gap-4">
-              {socialLinks.map((social, index) => (
-                <a
-                  key={index}
-                  href={social.href}
-                  aria-label={social.label}
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover-elevate active-elevate-2 transition-all"
-                  data-testid={`link-social-${social.label.toLowerCase()}`}
-                >
-                  <social.icon className="w-5 h-5" />
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Links sections */}
