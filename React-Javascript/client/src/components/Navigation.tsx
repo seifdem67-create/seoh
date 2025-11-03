@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { useQuery } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Moon, Sun, Languages } from "lucide-react";
+import { Menu, X, Moon, Sun, Languages, User } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -9,12 +10,24 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import logo from "@assets/logo.png";
+import { useLocation } from "wouter";
 
 export default function Navigation() {
   const { t, i18n } = useTranslation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isDark, setIsDark] = useState(true);
+  const [, setLocation] = useLocation();
+
+  const { data: user } = useQuery({
+    queryKey: ["user"],
+    queryFn: async () => {
+      const res = await fetch("/api/auth/user");
+      if (!res.ok) return null;
+      return res.json();
+    },
+    retry: false,
+  });
 
   useEffect(() => {
     const handleScroll = () => {
@@ -105,8 +118,30 @@ export default function Navigation() {
             ))}
           </div>
 
-          {/* Language, Theme toggle & Mobile menu button */}
+          {/* Auth, Language, Theme toggle & Mobile menu button */}
           <div className="flex items-center gap-2">
+            {user ? (
+              <Button
+                variant="default"
+                onClick={() => setLocation("/dashboard")}
+                className="rounded-full"
+                size="sm"
+              >
+                <User className="w-4 h-4 mr-2" />
+                <span className="hidden sm:inline">Dashboard</span>
+                <span className="sm:hidden">DB</span>
+              </Button>
+            ) : (
+              <Button
+                variant="default"
+                onClick={() => window.location.href = "/api/auth/google"}
+                className="rounded-full"
+                size="sm"
+              >
+                Login
+              </Button>
+            )}
+            
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button

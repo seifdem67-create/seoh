@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Brain, Shield, Bell } from "lucide-react";
+import smartwatch from "@assets/smartwatch.png";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -63,21 +64,23 @@ export default function Hero() {
           
           {/* Right visual */}
           <div className="relative">
-            <div className="relative w-full aspect-square max-w-xl mx-auto">
-              {/* Central brain icon with glow */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="relative">
-                  <div className="absolute inset-0 bg-primary rounded-full blur-3xl opacity-30 animate-glow" />
-                  <div className="relative bg-gradient-to-br from-primary to-accent p-12 rounded-full">
-                    <Brain className="w-32 h-32 text-white" />
-                  </div>
-                </div>
+            <div className="relative w-full aspect-square max-w-xl mx-auto flex items-center justify-center">
+              {/* Glowing background */}
+              <div className="absolute inset-0 bg-primary rounded-full blur-3xl opacity-20 animate-glow" />
+              
+              {/* Smartwatch image */}
+              <div className="relative z-10">
+                <img
+                  src={smartwatch}
+                  alt="Smart Watch"
+                  className="w-96 h-96 object-contain drop-shadow-2xl animate-float"
+                />
               </div>
               
               {/* Orbiting feature icons */}
               <div className="absolute inset-0 animate-[spin_20s_linear_infinite]">
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
-                  <div className="bg-card p-4 rounded-xl border border-primary/50 shadow-lg">
+                  <div className="bg-card p-4 rounded-xl border border-primary/50 shadow-lg backdrop-blur-sm">
                     <Shield className="w-8 h-8 text-primary" />
                   </div>
                 </div>
@@ -85,7 +88,7 @@ export default function Hero() {
               
               <div className="absolute inset-0 animate-[spin_15s_linear_infinite_reverse]">
                 <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2">
-                  <div className="bg-card p-4 rounded-xl border border-accent/50 shadow-lg">
+                  <div className="bg-card p-4 rounded-xl border border-accent/50 shadow-lg backdrop-blur-sm">
                     <Bell className="w-8 h-8 text-accent" />
                   </div>
                 </div>

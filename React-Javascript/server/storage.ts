@@ -1,4 +1,4 @@
-import { type User, type InsertUser } from "@shared/schema";
+import { type User, type InsertUser, type HealthData, type InsertHealthData } from "@shared/schema";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -7,13 +7,17 @@ export interface IStorage {
   getUserByGoogleId(googleId: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
   updateUser(id: string, updates: Partial<User>): Promise<User | undefined>;
+  getLatestHealthData(userId: string): Promise<HealthData | undefined>;
+  createHealthData(data: InsertHealthData): Promise<HealthData>;
 }
 
 export class MemStorage implements IStorage {
   private users: Map<string, User>;
+  private healthData: Map<string, HealthData[]>;
 
   constructor() {
     this.users = new Map();
+    this.healthData = new Map();
   }
 
   async getUser(id: string): Promise<User | undefined> {
@@ -54,6 +58,32 @@ export class MemStorage implements IStorage {
     const updatedUser = { ...user, ...updates };
     this.users.set(id, updatedUser);
     return updatedUser;
+  }
+
+  async getLatestHealthData(userId: string): Promise<HealthData | undefined> {
+    const userHealthData = this.healthData.get(userId);
+    if (!userHealthData || userHealthData.length === 0) return undefined;
+    return userHealthData[userHealthData.length - 1];
+  }
+
+  async createHealthData(insertData: InsertHealthData): Promise<HealthData> {
+    const id = randomUUID();
+    const recordedAt = new Date();
+    const data: HealthData = {
+      id,
+      userId: insertData.userId,
+      heartRate: insertData.heartRate || null,
+      steps: insertData.steps || null,
+      sleepHours: insertData.sleepHours || null,
+      emotionState: insertData.emotionState || null,
+      stressLevel: insertData.stressLevel || null,
+      recordedAt,
+    };
+    
+    const userHealthData = this.healthData.get(insertData.userId) || [];
+    userHealthData.push(data);
+    this.healthData.set(insertData.userId, userHealthData);
+    return data;
   }
 }
 

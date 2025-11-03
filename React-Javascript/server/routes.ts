@@ -33,6 +33,49 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.get("/api/health-data", async (req, res) => {
+    if (!req.isAuthenticated()) {
+      return res.status(401).json({ error: "Not authenticated" });
+    }
+    
+    const user = req.user as any;
+    const healthData = await storage.getLatestHealthData(user.id);
+    
+    if (!healthData) {
+      const sampleData = await storage.createHealthData({
+        userId: user.id,
+        heartRate: 72,
+        steps: 8420,
+        sleepHours: "7.5",
+        emotionState: "calm",
+        stressLevel: 3,
+      });
+      return res.json(sampleData);
+    }
+    
+    res.json(healthData);
+  });
+
+  app.post("/api/health-data", async (req, res) => {
+    if (!req.isAuthenticated()) {
+      return res.status(401).json({ error: "Not authenticated" });
+    }
+    
+    const user = req.user as any;
+    const { heartRate, steps, sleepHours, emotionState, stressLevel } = req.body;
+    
+    const healthData = await storage.createHealthData({
+      userId: user.id,
+      heartRate,
+      steps,
+      sleepHours,
+      emotionState,
+      stressLevel,
+    });
+    
+    res.json(healthData);
+  });
+
   app.post("/api/chat", async (req, res) => {
     try {
       const { messages } = req.body;
