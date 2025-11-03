@@ -1,19 +1,40 @@
-run = "npm run dev"
 modules = ["nodejs-20"]
-hidden = [".config", "package-lock.json"]
-entrypoint = "index.html"
 
 [nix]
-channel = "stable-24_05"
+channel = "stable-25_05"
 
-[unitTest]
-language = "nodejs"
+[workflows]
+runButton = "Project"
 
-[deployment]
-deploymentTarget = "static"
-build = ["npm", "run", "build"]
-publicDir = "dist"
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "dev-server"
+
+[[workflows.workflow]]
+name = "dev-server"
+author = "agent"
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd React-Javascript && npm install && npm run dev"
+waitForPort = 5000
 
 [[ports]]
-localPort = 5173
+localPort = 5000
 externalPort = 80
+
+[[ports]]
+localPort = 45321
+externalPort = 3000
+
+[agent]
+expertMode = true
+integrations = ["javascript_gemini:1.0.0"]

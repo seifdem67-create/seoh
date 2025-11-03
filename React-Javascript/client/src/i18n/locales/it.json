@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "about": "Chi Siamo",
+    "howItWorks": "Come Funziona",
+    "features": "Caratteristiche",
+    "contact": "Contatti"
+  },
+  "hero": {
+    "badge": "Rilevamento delle Emozioni con IA",
+    "title": "Braccialetto IA Emotivo",
+    "subtitle": "Monitoraggio della Salute Mentale",
+    "description": "Il rilevamento avanzato delle emozioni e i sensori intelligenti monitorano gli stati emotivi e mentali in tempo reale, avvisando automaticamente tutori e professionisti sanitari in caso di solitudine, stress o emergenza.",
+    "learnMore": "Scopri di Più",
+    "contactUs": "Contattaci",
+    "accuracy": "Tasso di Precisione",
+    "monitoring": "Monitoraggio 24/7",
+    "response": "Risposta agli Avvisi"
+  },
+  "about": {
+    "title": "Informazioni sul",
+    "titleHighlight": "Progetto",
+    "description": "Il Braccialetto IA Emotivo è una tecnologia indossabile rivoluzionaria che combina intelligenza artificiale avanzata con sensori biometrici per fornire monitoraggio e supporto continui della salute mentale.",
+    "aiPowered": {
+      "title": "Analisi Basata su IA",
+      "description": "I nostri algoritmi avanzati di apprendimento automatico analizzano i modelli emotivi con una precisione del 99,5%, rilevando cambiamenti sottili nello stato mentale prima che diventino critici."
+    },
+    "compassionate": {
+      "title": "Cura Compassionevole",
+      "description": "Progettato con l'empatia al centro, il nostro sistema fornisce un monitoraggio non invasivo che rispetta la dignità garantendo sicurezza e benessere."
+    },
+    "connected": {
+      "title": "Supporto Connesso",
+      "description": "Connette istantaneamente i propri cari e i professionisti sanitari quando è necessario un intervento, creando una rete di sicurezza di cura e supporto."
+    },
+    "mission": {
+      "title": "La Nostra Missione",
+      "p1": "Crediamo che tutti meritino l'accesso a un supporto proattivo per la salute mentale. Il Braccialetto IA Emotivo è stato creato per colmare il divario tra tecnologia e cura compassionevole, fornendo tranquillità alle famiglie e supporto immediato a coloro che ne hanno più bisogno.",
+      "p2": "Combinando ricerca all'avanguardia sull'IA con tecnologia indossabile pratica, stiamo rendendo il monitoraggio della salute mentale accessibile, conveniente ed efficace per tutti."
+    },
+    "stats": {
+      "users": "Utenti Attivi",
+      "partners": "Partner Sanitari",
+      "hours": "Ore Monitorate",
+      "satisfaction": "Tasso di Soddisfazione"
+    }
+  },
+  "howItWorks": {
+    "title": "Come",
+    "titleHighlight": "Funziona",
+    "description": "Il nostro processo in quattro fasi garantisce un monitoraggio completo della salute mentale con minima intrusione, combinando tecnologia all'avanguardia con cura compassionevole.",
+    "steps": {
+      "sensor": {
+        "title": "Rilevamento Sensori",
+        "description": "I sensori biometrici avanzati monitorano continuamente la frequenza cardiaca, la conduttanza cutanea, la temperatura corporea e i modelli di movimento."
+      },
+      "processing": {
+        "title": "Elaborazione IA",
+        "description": "I dati in tempo reale vengono elaborati attraverso le nostre reti neurali addestrate su milioni di punti dati sullo stato emotivo."
+      },
+      "analysis": {
+        "title": "Analisi dei Modelli",
+        "description": "Gli algoritmi di apprendimento automatico identificano modelli emotivi, anomalie e potenziali preoccupazioni con alta precisione."
+      },
+      "alerts": {
+        "title": "Avvisi Intelligenti",
+        "description": "Tutori e professionisti sanitari ricevono notifiche istantanee quando potrebbe essere necessario un intervento."
+      }
+    },
+    "learning": {
+      "title": "Apprendimento e Miglioramento Continui",
+      "monitoring": "Monitoraggio",
+      "monitoringDesc": "La raccolta continua dei dati garantisce che nessun momento critico venga perso",
+      "responseTime": "Tempo di Risposta",
+      "responseDesc": "Elaborazione fulminea e consegna degli avvisi quando è più importante",
+      "accuracy": "Precisione",
+      "accuracyDesc": "Precisione leader del settore nel rilevamento e nell'analisi delle emozioni"
+    }
+  },
+  "features": {
+    "title": "Caratteristiche",
+    "titleHighlight": "Potenti",
+    "description": "Ogni caratteristica è progettata con un obiettivo in mente: fornire il miglior supporto possibile per la salute mentale rispettando la privacy e mantenendo la facilità d'uso.",
+    "realTime": {
+      "title": "Monitoraggio in Tempo Reale",
+      "description": "Tracciamento continuo degli stati emotivi e fisiologici con analisi istantanea e riconoscimento dei modelli."
+    },
+    "privacy": {
+      "title": "Protezione della Privacy",
+      "description": "La crittografia end-to-end garantisce che tutti i dati sanitari personali rimangano sicuri e riservati in ogni momento."
+    },
+    "emergency": {
+      "title": "Avvisi di Emergenza",
+      "description": "Notifiche automatiche a tutori e professionisti sanitari quando vengono rilevate situazioni critiche."
+    },
+    "hipaa": {
+      "title": "Conforme HIPAA",
+      "description": "Pienamente conforme alle normative sulla privacy sanitaria, garantendo la protezione dei dati di grado medico."
+    },
+    "historical": {
+      "title": "Analisi Storica",
+      "description": "Traccia i modelli emotivi nel tempo per identificare le tendenze e migliorare i risultati di salute mentale a lungo termine."
+    },
+    "mobile": {
+      "title": "Dashboard Mobile",
+      "description": "L'app mobile intuitiva fornisce accesso istantaneo a approfondimenti, avvisi e comunicazione con i team di assistenza."
+    },
+    "privacyFirst": {
+      "title": "Privacy Prima di Tutto",
+      "items": [
+        "Crittografia di grado militare per tutte le trasmissioni e l'archiviazione dei dati",
+        "Condivisione dei dati controllata dall'utente con autorizzazioni granulari",
+        "Audit di sicurezza regolari di terze parti e certificazioni di conformità",
+        "Nessuna vendita di dati o uso per marketing di terze parti - mai"
+      ]
+    },
+    "smartAlerts": {
+      "title": "Avvisi Intelligenti",
+      "items": [
+        "Notifiche sensibili al contesto basate su gravità e modelli",
+        "Soglie di avviso personalizzabili per diverse situazioni",
+        "Consegna multicanale: SMS, email, push e chiamate vocali",
+        "Protocolli di escalation per situazioni critiche che richiedono azione immediata"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Mettiti in",
+    "titleHighlight": "Contatto",
+    "description": "Hai domande sul Braccialetto IA Emotivo? Siamo qui per aiutarti. Contatta il nostro team e risponderemo il prima possibile.",
+    "email": {
+      "title": "Inviaci un'Email"
+    },
+    "phone": {
+      "title": "Chiamaci",
+      "hours": "Lun-Ven, 9:00-18:00 EST"
+    },
+    "location": {
+      "title": "Visitaci",
+      "address1": "123 Innovation Drive",
+      "address2": "San Francisco, CA 94105"
+    },
+    "form": {
+      "name": "Il Tuo Nome",
+      "namePlaceholder": "Mario Rossi",
+      "email": "Indirizzo Email",
+      "emailPlaceholder": "mario@example.com",
+      "subject": "Oggetto",
+      "subjectPlaceholder": "Come possiamo aiutarti?",
+      "message": "Messaggio",
+      "messagePlaceholder": "Raccontaci di più sulla tua richiesta...",
+      "submit": "Invia Messaggio",
+      "successTitle": "Messaggio Inviato!",
+      "successDescription": "Grazie per averci contattato. Ti risponderemo entro 24 ore."
+    }
+  },
+  "footer": {
+    "description": "Tecnologia avanzata di rilevamento delle emozioni e monitoraggio della salute mentale che fornisce tranquillità attraverso la cura compassionevole basata sull'IA.",
+    "product": "Prodotto",
+    "company": "Azienda",
+    "resources": "Risorse",
+    "links": {
+      "features": "Caratteristiche",
+      "howItWorks": "Come Funziona",
+      "pricing": "Prezzi",
+      "faq": "FAQ",
+      "aboutUs": "Chi Siamo",
+      "careers": "Carriere",
+      "blog": "Blog",
+      "pressKit": "Kit Stampa",
+      "documentation": "Documentazione",
+      "support": "Supporto",
+      "privacyPolicy": "Informativa sulla Privacy",
+      "termsOfService": "Termini di Servizio"
+    },
+    "copyright": "Braccialetto IA Emotivo. Tutti i diritti riservati.",
+    "madeWith": "Realizzato con",
+    "forBetter": "per una migliore salute mentale"
+  }
+}

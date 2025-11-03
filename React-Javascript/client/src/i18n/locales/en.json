@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "about": "About",
+    "howItWorks": "How It Works",
+    "features": "Features",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "AI-Powered Emotion Detection",
+    "title": "Emotional AI Band",
+    "subtitle": "Mental Health Monitoring",
+    "description": "Advanced emotion detection and smart sensors monitor emotional and mental states in real-time, automatically alerting guardians and healthcare professionals in cases of loneliness, stress, or emergency.",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "accuracy": "Accuracy Rate",
+    "monitoring": "Real-time Monitoring",
+    "response": "Alert Response"
+  },
+  "about": {
+    "title": "About the",
+    "titleHighlight": "Project",
+    "description": "The Emotional AI Band is a revolutionary wearable technology that combines advanced artificial intelligence with biometric sensors to provide continuous mental health monitoring and support.",
+    "aiPowered": {
+      "title": "AI-Powered Analysis",
+      "description": "Our advanced machine learning algorithms analyze emotional patterns with 99.5% accuracy, detecting subtle changes in mental state before they become critical."
+    },
+    "compassionate": {
+      "title": "Compassionate Care",
+      "description": "Designed with empathy at its core, our system provides non-intrusive monitoring that respects dignity while ensuring safety and wellbeing."
+    },
+    "connected": {
+      "title": "Connected Support",
+      "description": "Instantly connects loved ones and healthcare professionals when intervention is needed, creating a safety net of care and support."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "p1": "We believe that everyone deserves access to proactive mental health support. The Emotional AI Band was created to bridge the gap between technology and compassionate care, providing peace of mind for families and immediate support for those who need it most.",
+      "p2": "By combining cutting-edge AI research with practical, wearable technology, we're making mental health monitoring accessible, affordable, and effective for everyone."
+    },
+    "stats": {
+      "users": "Active Users",
+      "partners": "Healthcare Partners",
+      "hours": "Hours Monitored",
+      "satisfaction": "Satisfaction Rate"
+    }
+  },
+  "howItWorks": {
+    "title": "How It",
+    "titleHighlight": "Works",
+    "description": "Our four-step process ensures comprehensive mental health monitoring with minimal intrusion, combining cutting-edge technology with compassionate care.",
+    "steps": {
+      "sensor": {
+        "title": "Sensor Detection",
+        "description": "Advanced biometric sensors continuously monitor heart rate, skin conductance, body temperature, and movement patterns."
+      },
+      "processing": {
+        "title": "AI Processing",
+        "description": "Real-time data is processed through our neural networks trained on millions of emotional state data points."
+      },
+      "analysis": {
+        "title": "Pattern Analysis",
+        "description": "Machine learning algorithms identify emotional patterns, anomalies, and potential concerns with high precision."
+      },
+      "alerts": {
+        "title": "Smart Alerts",
+        "description": "Guardians and healthcare professionals receive instant notifications when intervention may be needed."
+      }
+    },
+    "learning": {
+      "title": "Continuous Learning & Improvement",
+      "monitoring": "Monitoring",
+      "monitoringDesc": "Continuous data collection ensures no critical moments are missed",
+      "responseTime": "Response Time",
+      "responseDesc": "Lightning-fast processing and alert delivery when it matters most",
+      "accuracy": "Accuracy",
+      "accuracyDesc": "Industry-leading precision in emotion detection and analysis"
+    }
+  },
+  "features": {
+    "title": "Powerful",
+    "titleHighlight": "Features",
+    "description": "Every feature is designed with one goal in mind: providing the best possible mental health support while respecting privacy and maintaining ease of use.",
+    "realTime": {
+      "title": "Real-Time Monitoring",
+      "description": "Continuous tracking of emotional and physiological states with instant analysis and pattern recognition."
+    },
+    "privacy": {
+      "title": "Privacy Protection",
+      "description": "End-to-end encryption ensures all personal health data remains secure and confidential at all times."
+    },
+    "emergency": {
+      "title": "Emergency Alerts",
+      "description": "Automatic notifications to guardians and healthcare professionals when critical situations are detected."
+    },
+    "hipaa": {
+      "title": "HIPAA Compliant",
+      "description": "Fully compliant with healthcare privacy regulations, ensuring medical-grade data protection."
+    },
+    "historical": {
+      "title": "Historical Analysis",
+      "description": "Track emotional patterns over time to identify trends and improve long-term mental health outcomes."
+    },
+    "mobile": {
+      "title": "Mobile Dashboard",
+      "description": "Intuitive mobile app provides instant access to insights, alerts, and communication with care teams."
+    },
+    "privacyFirst": {
+      "title": "Privacy First",
+      "items": [
+        "Military-grade encryption for all data transmission and storage",
+        "User-controlled data sharing with granular permissions",
+        "Regular third-party security audits and compliance certifications",
+        "No data selling or third-party marketing use - ever"
+      ]
+    },
+    "smartAlerts": {
+      "title": "Smart Alerts",
+      "items": [
+        "Context-aware notifications based on severity and patterns",
+        "Customizable alert thresholds for different situations",
+        "Multi-channel delivery: SMS, email, push, and voice calls",
+        "Escalation protocols for critical situations requiring immediate action"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Get in",
+    "titleHighlight": "Touch",
+    "description": "Have questions about the Emotional AI Band? We're here to help. Reach out to our team and we'll respond as soon as possible.",
+    "email": {
+      "title": "Email Us"
+    },
+    "phone": {
+      "title": "Call Us",
+      "hours": "Mon-Fri, 9am-6pm EST"
+    },
+    "location": {
+      "title": "Visit Us",
+      "address1": "123 Innovation Drive",
+      "address2": "San Francisco, CA 94105"
+    },
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "How can we help you?",
+      "message": "Message",
+      "messagePlaceholder": "Tell us more about your inquiry...",
+      "submit": "Send Message",
+      "successTitle": "Message Sent!",
+      "successDescription": "Thank you for contacting us. We'll get back to you within 24 hours."
+    }
+  },
+  "footer": {
+    "description": "Advanced emotion detection and mental health monitoring technology that provides peace of mind through compassionate AI-powered care.",
+    "product": "Product",
+    "company": "Company",
+    "resources": "Resources",
+    "links": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "aboutUs": "About Us",
+      "careers": "Careers",
+      "blog": "Blog",
+      "pressKit": "Press Kit",
+      "documentation": "Documentation",
+      "support": "Support",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service"
+    },
+    "copyright": "Emotional AI Band. All rights reserved.",
+    "madeWith": "Made with",
+    "forBetter": "for better mental health"
+  }
+}
